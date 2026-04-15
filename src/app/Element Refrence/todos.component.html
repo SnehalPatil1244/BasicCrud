@@ -1,0 +1,686 @@
+<!-- 1-todo task -->
+
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #todocontrol type="text" class="form-control">
+            </div>
+            <button (click)="ontodoadd(todocontrol)" class="btn btn-sm btn-block btn-primary">Add Todo</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul class="list-group" *ngIf="todoArr.length > 0; else notodos">
+                <li *ngFor="let todo of todoArr; trackby :trackbyfun"
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{todo.todoItem}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #notodos>
+                <p class="alert alert-info">
+                    No Todo Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
+
+
+<!-- 2-student task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #studentcontrol type="text" class="form-control">
+                <div>
+                    <button (click)="onstudent(studentcontrol)" class="btn btn-block btn-sm btn-success">Add
+                        Student</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-8">
+            <ul class="list-group" *ngIf="studentArr.length > 0 ; else notstudent">
+                <li *ngFor="let stud of studentArr; trachby : trackbyfun1"
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{stud.name}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+
+            <ng-template #notstudent>
+                <p class="alert alert-info">
+                    No student Items Added Yet !!!
+                </p>
+            </ng-template>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- 3-Animal-task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #animalcontrol type="text" class="form-control">
+            </div>
+            <button (click)="onanimal(animalcontrol)" class="btn btn-sm btn-block btn-primary">Add Animal</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul class="list-group" *ngIf="AnimalArr.length > 0 ; else notanimal">
+                <li *ngFor=" let ani of AnimalArr; trackby : trackbyfun2"
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{ani.name}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #notanimal>
+                <p class="alert alert-info">
+                    No Animal Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- 4-Fruits-task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #Fruitcontrol type="text" class="form-control">
+            </div>
+            <button (click)="onfruit(Fruitcontrol)" class="btn btn-sm btn-block btn-info">Add Fruit</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul class="list-group" *ngIf="FruitsArr.length > 0 ; else nofruit">
+                <li *ngFor=" let fruit of FruitsArr; trackby : trackbyfun3"
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{fruit.name}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #nofruit>
+                <p class="alert alert-info">
+                    No Fruits Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
+
+
+<!-- 5-Employees-task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #employeecontrol type="text" class="form-control">
+            </div>
+            <button (click)="onemployee(employeecontrol)" class="btn btn-sm btn-block btn-warning">Add
+                Employees</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul class="list-group" *ngIf="EmployeeArr.length > 0; else noemployee">
+                <li *ngFor="let emp of EmployeeArr; trackby : trackbyfun4"
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{emp.empname}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #noemployee>
+                <p class="alert alert-info">
+                    No Employees Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
+
+
+<!-- 6- Cities-task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #citycontrol type="text" class="form-control">
+            </div>
+            <button (click)="Oncity(citycontrol)" class="btn btn-sm btn-block btn-danger">Add Cities</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul class="list-group" *ngIf="CitiesArr.length > 0; else nocity">
+                <li *ngFor="let cit of CitiesArr; trackby : trackbyfun5"
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{cit.Cname}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #nocity>
+                <p class="alert alert-info">
+                    No Cities Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
+
+
+<!-- 7-  Countries-task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #contrycontrol type="text" class="form-control">
+            </div>
+            <button (click)="oncountry(contrycontrol)" class="btn btn-sm btn-block btn-success">Add Countries</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul *ngIf="CountryArr.length > 0 ; else nocon" class="list-group">
+                <li *ngFor="let con of CountryArr trackby : trackbyfun6"
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{con.countname}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #nocon>
+                <p class="alert alert-info">
+                    No Countries Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
+
+
+<!-- 8-Cars-task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #carcontrol type="text" class="form-control">
+            </div>
+            <button (click)="oncar(carcontrol)" class="btn btn-sm btn-block btn-primary">Add Cars</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul *ngIf="CarArr.length > 0 ; else nocar" class="list-group">
+                <li *ngFor=" let car of CarArr trackby : trackbyfun7"
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{car.carname}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #nocar>
+                <p class="alert alert-info">
+                    No Cars Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
+
+
+<!-- 9-Bikes-task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #bikecontrol type="text" class="form-control">
+            </div>
+            <button (click)="onbike(bikecontrol)" class="btn btn-sm btn-block btn-warning">Add Bikes</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul *ngIf="BikeArr.length > 0 ; else nobike" class="list-group">
+                <li *ngFor="let bike of BikeArr ; trackby : trackbyfun8"
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{bike.bikename}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #nobike>
+                <p class="alert alert-info">
+                    No Bikes Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
+
+<!--10-Movies-task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #moviecontrol type="text" class="form-control">
+            </div>
+            <button (click)="onmovie(moviecontrol)" class="btn btn-sm btn-block btn-info">Add Movies</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul *ngIf="MovieArr.length > 0 ; else nomovie" class="list-group">
+                <li *ngFor="let Movie of MovieArr ; trackby : trackbyfun9"
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{Movie.movname}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #nomovie>
+                <p class="alert alert-info">
+                    No Movies Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
+
+
+<!--11-Songs-task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #songcontrol type="text" class="form-control">
+            </div>
+            <button (click)="onsongs(songcontrol)" class="btn btn-sm btn-block btn-success">Add Songs</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul *ngIf="SongsArr.length > 0 ; else nosong" class="list-group">
+                <li *ngFor=" let song of SongsArr; trackby : trackbyfun10"
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{song.songname}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #nosong>
+                <p class="alert alert-info">
+                    No Songs Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
+
+
+<!--12-Books-task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #bookcontrol type="text" class="form-control">
+            </div>
+            <button (click)="onbook(bookcontrol)" class="btn btn-sm btn-block btn-danger">Add Books</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul *ngIf="BookArr.length > 0 ; else nobook" class="list-group">
+                <li *ngFor="let book of BookArr ; trackby : trackbyfun11"
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{book.bookname}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #nobook>
+                <p class="alert alert-info">
+                    No Books Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
+
+<!--13-Subjects-task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #subjectcontrol stype="text" class="form-control">
+            </div>
+            <button (click)="onsubject(subjectcontrol)"  class="btn btn-sm btn-block btn-warning">Add Subjects</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul *ngIf="SubjectArr.length > 0; else nosubject" class="list-group">
+                <li *ngFor="let Subject of SubjectArr; trackby : trackbyfun13"
+
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{Subject.subname}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #nosubject>
+                <p class="alert alert-info">
+                    No Subjects Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
+
+
+<!--14-Teachers-task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #teachercontrol type="text" class="form-control">
+            </div>
+            <button (click)="onteacher(teachercontrol)"class="btn btn-sm btn-block btn-info">Add Teachers</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul *ngIf="TeacherArr.length > 0; else notecher"class="list-group">
+                <li *ngFor="let tech of TeacherArr; trachby : trackbyfun14 "
+
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{tech.Teachname}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #notecher>
+                <p class="alert alert-info">
+                    No Teachers Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
+
+
+<!--15- Courses-task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #coursecontrol type="text" class="form-control">
+            </div>
+            <button (click)="oncourse(coursecontrol)" class="btn btn-sm btn-block btn-primary">Add  Courses</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul *ngIf="CoursesArr.length > 0; else nocourse"  class="list-group">
+                <li *ngFor="let cor of CoursesArr; tracjby : trachbyfun15"
+
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{cor.Corname}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #nocourse>
+                <p class="alert alert-info">
+                    No  Courses Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
+
+<!--16- Departments-task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input  #departcontrol type="text" class="form-control">
+            </div>
+            <button (click)="ondepartment(departcontrol)" class="btn btn-sm btn-block btn-success">Add  Departments</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul  *ngIf="DeparntmentArr.length > 0 ; else nodepart" class="list-group">
+                <li *ngFor="let dep of DeparntmentArr; trackby : trackbyfun16"
+
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{dep.Depname}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #nodepart>
+                <p class="alert alert-info">
+                    No  Departments Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
+
+<!--17- Languages-task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #languagecontrol type="text" class="form-control">
+            </div>
+            <button (click)="onlang(languagecontrol)" class="btn btn-sm btn-block btn-danger">Add  Languages</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul *ngIf="LanguagesArr.length > 0 ; else nolang" class="list-group">
+                <li *ngFor="let lang of LanguagesArr; trackby : trachbyfun17"
+
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{lang.langname}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #nolang>
+                <p class="alert alert-info">
+                    No Languages Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
+
+<!--18- Colors-task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #colorcontrol type="text" class="form-control">
+            </div>
+            <button (click)="oncolor(colorcontrol)"  class="btn btn-sm btn-block btn-warning">Add  Colors</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul *ngIf="ColorArr.length > 0 ; else nocolor"class="list-group">
+                <li *ngFor=" let color of ColorArr ; trackby : trackbyfun18"
+
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{color.colorname}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #nocolor>
+                <p class="alert alert-info">
+                    No Colors Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
+
+<!--19-  Sports-task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #sportscontrol type="text" class="form-control">
+            </div>
+            <button (click)="onsport(sportscontrol)"  class="btn btn-sm btn-block btn-info">Add   Sports</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul *ngIf="SportsArr.length > 0 ; else nosport" class="list-group">
+                <li *ngFor=" let spo of SportsArr ; trackby : trackbyfun19"
+
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{spo.sportname}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #nosport>
+                <p class="alert alert-info">
+                    No Sports Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
+
+
+<!--20-  Devices-task -->
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+            <div class="form-group">
+                <input #devicecontrol type="text" class="form-control">
+            </div>
+            <button  (click)="ondevice(devicecontrol)" class="btn btn-sm btn-block btn-success">Add   Devices</button>
+
+
+        </div>
+        <div class="col-md-8">
+            <ul  *ngIf="DeviceArr.length > 0 ; else nodev"class="list-group">
+                <li *ngFor="let devi of DeviceArr ; trackby : trackbyfun20" 
+
+                    class="list-group-item d-flex justify-content-between">
+                    <strong>{{devi.Devname}}</strong>
+
+                    <div>
+                        <button class=" mr-2 btn btn-sm btn-outline-primary">Edit</button>
+                        <button class=" mr-2 btn btn-sm btn-outline-danger">Remove</button>
+                    </div>
+                </li>
+            </ul>
+            <ng-template #nodev>
+                <p class="alert alert-info">
+                    No Devices Items Added Yet !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div>
